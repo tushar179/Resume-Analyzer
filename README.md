@@ -132,7 +132,7 @@ Contributions are welcome. Feel free to fork the repo and submit a pull request.
 
 Author
 
-**Pranav Zaware**
-GitHub: https://github.com/Pranav0402
+**Tushar Patil**
+GitHub: https://github.com/tushar179
 
 ---
